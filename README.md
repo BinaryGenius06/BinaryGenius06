@@ -33,19 +33,6 @@ Bots and pipelines that replace manual WhatsApp/DM workflows — lead qualificat
 
 ---
 
-### Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=BinaryGenius06&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=BinaryGenius06&layout=compact&theme=tokyonight&hide_border=true" height="160"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BinaryGenius06&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
 ### Open to
 
 Freelance automation for Indian businesses — lead qualification · customer support bots · document processing · workflow automation
