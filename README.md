@@ -6,7 +6,7 @@ I'm a second-year Mathematics and Computing student at IIT Delhi (dual degree, b
 
 - [csot-genai-submissions](https://github.com/BinaryGenius06/csot-genai-submissions): my work from the CSoT GenAI/Agentic track at DevClub, IIT Delhi. Week by week it goes from a terminal chatbot to Code Scout, a command line coding agent that finds bugs, edits code, runs tests, and asks before it changes anything. So far I've only tested it on a small repo of my own. I finished 9th out of 132, and the README says what works and what doesn't.
 - [ecommerce-support-agent](https://github.com/BinaryGenius06/ecommerce-support-agent): a customer support agent for e-commerce, built with Llama 4 Scout on Groq, FastAPI and Docker. Top 10 at the Speedathon hackathon (DevClub x Nasiko Labs).
-- IMC Prosperity 2026: a market-making bot for a global algo trading competition. Our team finished around 3,000th out of 12,000+ teams.
+- IMC Prosperity 2026: a market-making bot for a global algo trading competition. Our team finished around 2,000th out of 12,000+ teams.
 
 ### Right now
 
